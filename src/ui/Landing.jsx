@@ -20,7 +20,7 @@ export default function Landing({ onStart }) {
   }
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-[#7EC8F0]">
+    <div className="relative h-full w-full overflow-y-auto bg-[#7EC8F0]">
       {/* 하늘·초원 그라데이션 */}
       <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg,#8FD3F5 0%,#7EC8F0 38%,#A7DE7B 62%,#6AB150 100%)' }} />
       {/* 해 */}
@@ -45,7 +45,7 @@ export default function Landing({ onStart }) {
         <FullscreenButton />
       </div>
 
-      <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 pb-[10vh] text-center">
+      <div className="relative z-10 flex min-h-full flex-col items-center justify-center px-6 py-8 text-center">
         <h1
           className="font-pixel text-6xl font-bold text-white md:text-8xl"
           style={{ textShadow: '0 3px 0 #3f7a2e, 0 0 22px rgba(255,255,255,0.5)' }}
@@ -65,6 +65,15 @@ export default function Landing({ onStart }) {
         >
           시작하기 🥅
         </button>
+        <details className="relative mt-4 w-full max-w-xs rounded-xl border border-[#3f7a2e] bg-[#fff9ed] px-3 text-left text-sm text-[#2e4a1e]">
+          <summary className="cursor-pointer py-2 font-bold focus-visible:outline-2 focus-visible:outline-[#3f7a2e]">
+            업데이트 내역 · <time dateTime="2026-12-02">2026.12.02</time>
+          </summary>
+          <ul className="mb-3 list-disc space-y-1 pl-4 leading-relaxed">
+            <li>첫 화면에서 마지막 업데이트 날짜와 내역을 볼 수 있어요.</li>
+            <li>앱이 사용하는 라이브러리의 보안을 보완했어요.</li>
+          </ul>
+        </details>
       </div>
 
       <div className="relative z-30">
